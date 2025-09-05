@@ -1,5 +1,8 @@
 body {
-  background-image: url("image.jpg");
+  background-image: url(https://cdn.freecodecamp.org/curriculum/css-cafe/beans.jpg);
+  background-position: center; /* Canh giữa ảnh */
+  background-repeat: no-repeat; /* Không lặp ảnh */
+  background-attachment: fixed;
   font-family: sans-serif;
   padding: 20px;
 }
@@ -97,4 +100,7 @@ a:hover {
 
 a:active {
   color: brown;
+}
+.bany {
+  width: 20%;
 }
